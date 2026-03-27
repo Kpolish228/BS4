@@ -1,0 +1,393 @@
+﻿<!doctype html>
+<html lang="sk" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="OBSIDIAN Premium Grooming. Tailored cuts, straight-razor shaves, and absolute refinement." />
+    <title>OBSIDIAN Premium Barbershop</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top">
+    <div class="noise-overlay" aria-hidden="true"></div>
+    
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#home" aria-label="OBSIDIAN home">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="square"><path d="M12 2L2 12l10 10 10-10L12 2z"/><path d="M12 2v20"/></svg>
+          </span>
+          <span class="logo-text">OBSIDIAN</span>
+        </a>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
+          <ul>
+            <li><a href="#home" data-i18n="nav.home">Home</a></li>
+            <li><a href="#services" data-i18n="nav.services">Services</a></li>
+            <li><a href="#barbers" data-i18n="nav.barbers">Barbers</a></li>
+            <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+            <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+            <li><a href="#booking" data-i18n="nav.booking">Booking</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls" aria-label="Site controls">
+          <div class="lang-switcher" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang="sk" aria-pressed="true">SK</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+          </div>
+          <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">
+            <span aria-hidden="true">☾</span>
+          </button>
+          <a id="mobileBookCta" class="header-book-cta" href="#booking">
+            <span data-i18n="cta.book">Book now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-label="Hero section">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-content reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Since 2013</p>
+          <h1 data-i18n="hero.title">Sharp style. Calm confidence.</h1>
+          <p class="hero-text" data-i18n="hero.subtitle">
+            Premium barbering with detail-driven fades, beard sculpting, and classic razor rituals.
+          </p>
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 id="services-title" class="section-title" data-i18n="services.title">Services</h2>
+            <div class="section-header-line"></div>
+          </div>
+          <p class="section-lead reveal" data-i18n="services.lead">
+            Tailored grooming sessions built around your look, schedule, and routine.
+          </p>
+          
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg>
+              </div>
+              <h3 data-i18n="services.cut.title">Precision Cut</h3>
+              <p data-i18n="services.cut.text">Personalized haircut with wash and final styling.</p>
+              <p class="service-price">from €28</p>
+              <div class="service-decorator"></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M4 12V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4M4 12v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"></path><path d="M10 16h4"></path></svg>
+              </div>
+              <h3 data-i18n="services.shave.title">Straight Razor Shave</h3>
+              <p data-i18n="services.shave.text">Hot towel prep, classic shave, and soothing finish.</p>
+              <p class="service-price">from €24</p>
+              <div class="service-decorator"></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v18"></path><path d="M17 3v18"></path><path d="M3 14h18"></path><path d="M3 10h18"></path></svg>
+              </div>
+              <h3 data-i18n="services.beard.title">Beard Sculpt</h3>
+              <p data-i18n="services.beard.text">Line-up, shape correction, and conditioning treatment.</p>
+              <p class="service-price">from €19</p>
+              <div class="service-decorator"></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path></svg>
+              </div>
+              <h3 data-i18n="services.skin.title">Face Refresh</h3>
+              <p data-i18n="services.skin.text">Deep cleanse with steam, massage, and hydration.</p>
+              <p class="service-price">from €22</p>
+              <div class="service-decorator"></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2A10 10 0 0 0 2 12c0 5.5 4.5 10 10 10a10 10 0 0 0 10-10C22 6.5 17.5 2 12 2z"></path><path d="M12 2v20"></path><path d="M12 12h10"></path></svg>
+              </div>
+              <h3 data-i18n="services.fade.title">Skin Fade</h3>
+              <p data-i18n="services.fade.text">Clean gradient fade designed for your head shape.</p>
+              <p class="service-price">from €31</p>
+              <div class="service-decorator"></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"></circle><path d="M3 21v-2a7 7 0 0 1 14 0v2"></path></svg>
+              </div>
+              <h3 data-i18n="services.kids.title">Kids Cut</h3>
+              <p data-i18n="services.kids.text">Patient, friendly service for younger gentlemen.</p>
+              <p class="service-price">from €17</p>
+              <div class="service-decorator"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section barbers" id="barbers" aria-labelledby="barbers-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 id="barbers-title" class="section-title" data-i18n="barbers.title">Meet the barbers</h2>
+            <div class="section-header-line"></div>
+          </div>
+          <div class="barbers-grid">
+            <article class="barber-card reveal">
+              <div class="barber-photo" style="background-image: url('assets/images/barber-alex.jpg')" role="img" aria-label="Alex Mercer portrait"></div>
+              <div class="barber-info">
+                <h3>Alex Mercer</h3>
+                <p data-i18n="barbers.alex">Fade specialist, 11 years experience.</p>
+                <p class="barber-exp" data-i18n="barbers.alex.exp">Experience: 11 years</p>
+                <p class="barber-history" data-i18n="barbers.alex.history">Started in a classic neighborhood shop and became known for ultra-clean taper finishes.</p>
+              </div>
+            </article>
+            <article class="barber-card reveal">
+              <div class="barber-photo" style="background-image: url('assets/images/barber-marta.jpg')" role="img" aria-label="Marta Kovacs portrait"></div>
+              <div class="barber-info">
+                <h3>Marta Kovacs</h3>
+                <p data-i18n="barbers.marta">Beard architecture and classic shaves.</p>
+                <p class="barber-exp" data-i18n="barbers.marta.exp">Experience: 8 years</p>
+                <p class="barber-history" data-i18n="barbers.marta.history">Trained in old-school straight-razor rituals and modern facial grooming techniques.</p>
+              </div>
+            </article>
+            <article class="barber-card reveal">
+              <div class="barber-photo" style="background-image: url('assets/images/barber-denis.jpg')" role="img" aria-label="Denis Volkov portrait"></div>
+              <div class="barber-info">
+                <h3>Denis Volkov</h3>
+                <p data-i18n="barbers.denis">Texture cuts and modern styling.</p>
+                <p class="barber-exp" data-i18n="barbers.denis.exp">Experience: 6 years</p>
+                <p class="barber-history" data-i18n="barbers.denis.history">Built his craft in editorial styling, now blending trend cuts with practical everyday wear.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section portfolio" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 id="portfolio-title" class="section-title" data-i18n="portfolio.title">Portfolio</h2>
+            <div class="section-header-line"></div>
+          </div>
+          <p class="section-lead reveal" data-i18n="portfolio.lead">Real work from real appointments.</p>
+          <div class="portfolio-masonry">
+            <button class="portfolio-item reveal tall" type="button" data-lightbox-src="assets/images/portfolio-1-lg.jpg" data-lightbox-alt="Barber refining finish">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/portfolio-1.jpg" alt="Barber processing styling" width="800" height="1100" loading="lazy" />
+                <div class="portfolio-overlay"><span>VIEW</span></div>
+              </div>
+            </button>
+            <button class="portfolio-item reveal short" type="button" data-lightbox-src="assets/images/portfolio-2-lg.jpg" data-lightbox-alt="Detailed fade adjustments">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/portfolio-2.jpg" alt="Detailed fade adjustments" width="800" height="700" loading="lazy" />
+                <div class="portfolio-overlay"><span>VIEW</span></div>
+              </div>
+            </button>
+            <button class="portfolio-item reveal tall" type="button" data-lightbox-src="assets/images/portfolio-3-lg.jpg" data-lightbox-alt="Straight razor prep">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/portfolio-3.jpg" alt="Straight razor prep" width="800" height="1000" loading="lazy" />
+                <div class="portfolio-overlay"><span>VIEW</span></div>
+              </div>
+            </button>
+            <button class="portfolio-item reveal tall" type="button" data-lightbox-src="assets/images/portfolio-4-lg.jpg" data-lightbox-alt="Mid fade with beard line-up">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/portfolio-4.jpg" alt="Mid fade with beard line-up" width="800" height="1100" loading="lazy" />
+                <div class="portfolio-overlay"><span>VIEW</span></div>
+              </div>
+            </button>
+            <button class="portfolio-item reveal short" type="button" data-lightbox-src="assets/images/portfolio-5-lg.jpg" data-lightbox-alt="Premium interior elements">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/portfolio-5.jpg" alt="Premium interior elements" width="800" height="700" loading="lazy" />
+                <div class="portfolio-overlay"><span>VIEW</span></div>
+              </div>
+            </button>
+            <button class="portfolio-item reveal medium" type="button" data-lightbox-src="assets/images/portfolio-6-lg.jpg" data-lightbox-alt="Classic pompadour styling">
+              <div class="portfolio-img-wrap">
+                <img src="assets/images/portfolio-6.jpg" alt="Classic pompadour styling" width="800" height="850" loading="lazy" />
+                <div class="portfolio-overlay"><span>VIEW</span></div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 id="reviews-title" class="section-title" data-i18n="reviews.title">Client reviews</h2>
+            <div class="section-header-line"></div>
+          </div>
+          <p class="section-lead reveal" data-i18n="reviews.lead">The highest-rated grooming experience, trusted by patrons of excellence.</p>
+          <p id="reviewsStatus" class="reviews-status" aria-live="polite" data-i18n="reviews.loading">Loading reviews...</p>
+          <div id="reviewsList" class="reviews-grid"></div>
+        </div>
+      </section>
+
+      <section class="section booking" id="booking" aria-labelledby="booking-title">
+        <div class="container booking-wrap reveal">
+          <div class="booking-intro">
+            <h2 id="booking-title" class="section-title" data-i18n="booking.title">Book your session</h2>
+            <p class="section-lead" data-i18n="booking.lead">Reserve your time securely. We confirm with absolute discretion.</p>
+            
+            <div class="contact-compact">
+              <p data-i18n="contact.address">Hlavna 59, Kosice</p>
+              <p><a href="tel:+3612345678" aria-label="Call barbershop">+36 1 234 5678</a></p>
+              <div class="contact-map" style="margin-top: 2rem;">
+                <iframe
+                  src="https://www.google.com/maps?q=Hlavna%2059%2C%20Kosice%2C%20Slovakia&output=embed"
+                  width="100%"
+                  height="250"
+                  style="border:0; outline: 1px solid var(--border);"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Barbershop location map">
+                </iframe>
+              </div>
+            </div>
+          </div>
+
+          <form id="bookingForm" class="booking-form" action="/api/booking" method="post" novalidate>
+            <div class="form-row">
+              <label for="name" data-i18n="booking.name">Name *</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="form-row">
+              <label for="phone" data-i18n="booking.phone">Phone *</label>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                autocomplete="tel"
+                required
+                aria-describedby="phoneHint"
+              />
+              <small id="phoneHint" class="input-hint" data-i18n="booking.phoneHint">Example: +36 (30) 123-45-67</small>
+            </div>
+
+            <div class="form-row" id="serviceRow">
+              <label for="service" data-i18n="booking.service">Service *</label>
+              <select id="service" name="service" required>
+                <option value="" data-i18n="booking.servicePlaceholder">Choose a service</option>
+                <option value="precision-cut" data-i18n="services.cut.title">Precision Cut</option>
+                <option value="straight-razor" data-i18n="services.shave.title">Straight Razor Shave</option>
+                <option value="beard-sculpt" data-i18n="services.beard.title">Beard Sculpt</option>
+                <option value="skin-fade" data-i18n="services.fade.title">Skin Fade</option>
+              </select>
+            </div>
+
+            <div class="form-row quick-booking-row">
+              <label class="switch" for="quickBooking">
+                <input id="quickBooking" name="quickBooking" type="checkbox" />
+                <span class="switch-slider" aria-hidden="true"></span>
+                <span data-i18n="booking.quick">Quick booking (name + phone only)</span>
+              </label>
+            </div>
+
+            <div id="detailedFields">
+              <div class="form-row">
+                <label for="barber" data-i18n="booking.barber">Preferred barber</label>
+                <select id="barber" name="barber">
+                  <option value="" data-i18n="booking.anyBarber">Any available</option>
+                  <option value="alex">Alex Mercer</option>
+                  <option value="marta">Marta Kovacs</option>
+                  <option value="denis">Denis Volkov</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+
+                <label for="notes" data-i18n="booking.notes">Notes</label>
+                <textarea id="notes" name="notes" rows="3" maxlength="280"></textarea>
+              </div>
+            </div>
+
+            <div class="form-row consent-row">
+              <label class="consent-label" for="consent">
+                <input id="consent" name="consent" type="checkbox" required />
+                <span data-i18n="booking.consent">I agree to data processing for booking communication. *</span>
+              </label>
+            </div>
+
+            <button id="submitBtn" class="btn btn-primary btn-submit" type="submit" disabled>
+              <span data-i18n="booking.submit">Send booking</span>
+            </button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- The Contact section is merged conceptually, but we keep the logic intact so JS intersection observer won't break if needed. Actually script limits IntersectionObserver to #services and #booking only. That's fine. -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title" style="display:none;">
+        <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+        <!-- Intentionally hidden as we styled booking section to hold contact info, maintaining 1:1 functional flow. -->
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M12 2L2 12l10 10 10-10L12 2z"/><path d="M12 2v20"/></svg>
+          </span>
+          <p><span>© </span><span id="year"></span><span> OBSIDIAN Grooming</span></p>
+        </div>
+        <div class="footer-links">
+            <p data-i18n="contact.hours">Mon-Sat: 09:00-20:00</p>
+            <div class="social-links" style="display: flex; gap: 1.1rem; margin: 0.75rem 0; justify-content: flex-end;">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon" style="color: var(--text-muted); transition: color 0.3s ease;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="social-icon" style="color: var(--text-muted); transition: color 0.3s ease;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+              </a>
+              <a href="https://web.telegram.org/" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="social-icon" style="color: var(--text-muted); transition: color 0.3s ease;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </a>
+              <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-icon" style="color: var(--text-muted); transition: color 0.3s ease;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              </a>
+            </div>
+          <a href="#top" data-i18n="footer.top" class="back-to-top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio image viewer" aria-hidden="true">
+      <div class="lightbox-backdrop"></div>
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close image viewer">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1" fill="none"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImage" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+    </div>
+  </body>
+</html>
+

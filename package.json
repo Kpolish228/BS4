@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-barbershop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static barbershop site with Netlify Functions for booking and reviews proxy.",
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy",
+    "deploy:prod": "netlify deploy --prod"
+  }
+}
